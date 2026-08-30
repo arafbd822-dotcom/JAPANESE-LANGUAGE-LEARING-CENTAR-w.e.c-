@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan Language Center | Chatmohar, Pabna</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,"Noto Sans Bengali",sans-serif;background:#f6f8fb;color:#172033;line-height:1.6}
+header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid #eee;box-shadow:0 2px 12px #00000012}
+.nav{max-width:1150px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#a40016;font-size:20px}
+.brand img{width:52px;height:52px;object-fit:contain}
+nav a{color:#172033;text-decoration:none;margin-left:18px;font-weight:700}
+nav a:hover{color:#b00020}
+.hero{min-height:590px;display:flex;align-items:center;text-align:center;color:#fff;background:
+linear-gradient(135deg,#700014e8,#b00020d9,#172033e8),
+url("https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1800&q=80") center/cover}
+.hero-inner{max-width:900px;margin:auto;padding:70px 20px}
+.hero-logo{width:125px;height:125px;object-fit:contain;background:#fff;border-radius:50%;padding:8px;margin-bottom:15px}
+.jp{font-size:25px;letter-spacing:5px}
+h1{font-size:48px;line-height:1.15;margin:10px 0}
+.hero p{font-size:20px;margin:12px 0}
+.btn{display:inline-block;padding:14px 25px;border-radius:8px;text-decoration:none;font-weight:800;margin:10px 5px}
+.btn-primary{background:#e4002b;color:#fff}
+.btn-light{background:#fff;color:#9d001c}
+.notice{background:#fff1f3;color:#8e0018;text-align:center;padding:13px;font-weight:800}
+section{padding:70px 20px}
+.container{max-width:1100px;margin:auto}
+.title{text-align:center;margin-bottom:35px}
+.title h2{font-size:34px;color:#9d001c}
+.title p{color:#657085;margin-top:7px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:14px;padding:30px;box-shadow:0 8px 25px #17203312;border:1px solid #eee;text-align:center}
+.icon{font-size:42px}.card h3{color:#9d001c;margin:12px 0}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:stretch}
+.about-box{background:#fff;padding:35px;border-radius:14px;box-shadow:0 8px 25px #17203312}
+.highlight{background:#9d001c;color:#fff;border-radius:14px;padding:35px;text-align:center}
+.highlight .big{font-size:70px}
+.form-wrap{max-width:850px;margin:auto;background:#fff;padding:35px;border-radius:15px;box-shadow:0 8px 30px #17203318}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:18px}
+label{display:block;font-weight:800;margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd2dc;border-radius:8px;font-size:15px}
+textarea{min-height:110px;resize:vertical}
+.submit{width:100%;padding:15px;background:#9d001c;color:#fff;border:0;border-radius:8px;font-size:17px;font-weight:800;cursor:pointer}
+.contact{background:#172033;color:#fff}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.contact-card{text-align:center;padding:25px;background:#ffffff0d;border-radius:12px}
+.contact-card h3{color:#ffd166;margin-bottom:8px}
+footer{background:#0d1422;color:#fff;text-align:center;padding:25px}
+@media(max-width:800px){
+ .nav{flex-direction:column}.brand{font-size:17px}nav a{margin:0 5px;font-size:13px}
+ h1{font-size:35px}.hero{min-height:520px}.cards,.about,.contact-grid{grid-template-columns:1fr}
+ .row{grid-template-columns:1fr}.form-wrap{padding:22px}
+}
+
+.student-item{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 18px;margin-bottom:10px;background:#f8fafc;border:1px solid #e2e6ed;border-radius:10px}
+.student-number{font-weight:800;color:#9d001c;min-width:38px}
+.student-name{font-weight:800;flex:1}
+.student-course{font-size:14px;color:#657085}
+.empty-list{text-align:center;padding:25px;color:#657085}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav">
+  <div class="brand"><img src="logo.png" alt="World Touch Education Logo"> Japan Language Center</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#admission">Admission</a>
+    <a href="#student-list">Student List</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-inner">
+  <img class="hero-logo" src="logo.png" alt="Center Logo">
+  <div class="jp">日本語を学ぼう 🇯🇵</div>
+  <h1>Japan Language Center</h1>
+  <p>Chatmohar, Pabna • Notun Bazar</p>
+  <p>জাপানি ভাষা শিখুন — আপনার ভবিষ্যৎ গড়ুন</p>
+  <a class="btn btn-primary" href="#admission">📝 ভর্তি আবেদন</a>
+  <a class="btn btn-light" href="#courses">📚 কোর্স দেখুন</a>
+</div>
+</section>
+
+<div class="notice">📢 নতুন ব্যাচে ভর্তি চলছে! • আসন সীমিত • আজই আবেদন করুন</div>
+
+<section id="courses">
+<div class="container">
+ <div class="title"><h2>📚 আমাদের কোর্স</h2><p>জাপানি ভাষা শেখার জন্য ধাপে ধাপে প্রশিক্ষণ</p></div>
+ <div class="cards">
+  <div class="card"><div class="icon">🇯🇵</div><h3>JLPT N5</h3><p>Hiragana, Katakana, Basic Kanji, Vocabulary, Grammar ও Conversation-এর ভিত্তি তৈরি করুন।</p></div>
+  <div class="card"><div class="icon">🎓</div><h3>JLPT N4</h3><p>N4 পরীক্ষার প্রস্তুতির জন্য Grammar, Kanji, Reading, Listening ও Practice Test।</p></div>
+  <div class="card"><div class="icon">💼</div><h3>JFT / SSW Preparation</h3><p>জাপানে কাজের প্রস্তুতির জন্য ভাষা, Interview ও প্রয়োজনীয় প্রস্তুতি সম্পর্কে গাইডলাইন।</p></div>
+ </div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+ <div class="about">
+  <div class="about-box">
+   <h2>🇯🇵 Japan Language Center</h2>
+   <p>আমাদের লক্ষ্য হলো শিক্ষার্থীদের জাপানি ভাষায় দক্ষ করে তোলা এবং JLPT/JFT-এর মতো পরীক্ষার জন্য প্রস্তুত হতে সহায়তা করা।</p>
+   <br><p><b>📍 ঠিকানা:</b> Notun Bazar, Chatmohar, Pabna, Bangladesh</p>
+  </div>
+  <div class="highlight"><div class="big">富士山</div><h2>Learn Japanese</h2><p>Learn Today • Build Your Future</p></div>
+ </div>
+</div>
+</section>
+
+<section id="admission">
+ <div class="container">
+  <div class="title"><h2>📝 Online Admission</h2><p>ফর্ম পূরণ করে ভর্তি আবেদন করুন</p></div>
+  <div class="form-wrap">
+   <form id="admissionForm">
+    <div class="row">
+     <div class="field"><label>শিক্ষার্থীর নাম *</label><input id="name" required placeholder="পূর্ণ নাম"></div>
+     <div class="field"><label>মোবাইল নম্বর *</label><input id="phone" required placeholder="01740551723"></div>
+    </div>
+    <div class="row">
+     <div class="field"><label>পিতার নাম</label><input id="father" placeholder="পিতার নাম"></div>
+     <div class="field"><label>জন্ম তারিখ</label><input id="dob" type="date"></div>
+    </div>
+    <div class="row">
+     <div class="field"><label>শিক্ষাগত যোগ্যতা *</label><select id="education" required><option value="">নির্বাচন করুন</option><option>SSC</option><option>HSC</option><option>Diploma</option><option>Honours</option><option>Other</option></select></div>
+     <div class="field"><label>কোর্স *</label><select id="course" required><option value="">কোর্স নির্বাচন করুন</option><option>JLPT N5</option><option>JLPT N4</option><option>JFT / SSW Preparation</option></select></div>
+    </div>
+    <div class="field"><label>ঠিকানা *</label><textarea id="address" required placeholder="বর্তমান ঠিকানা"></textarea></div>
+    <div class="field"><label>কেন জাপানি ভাষা শিখতে চান?</label><textarea id="reason" placeholder="আপনার উত্তর লিখুন"></textarea></div>
+    <div class="field"><label>ছবি</label><input id="photo" type="file" accept="image/*"></div>
+    <button class="submit" type="submit">✅ ভর্তি আবেদন Submit করুন</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section id="student-list">
+ <div class="container">
+  <div class="title">
+   <h2>👨‍🎓 ভর্তি হওয়া শিক্ষার্থীদের তালিকা</h2>
+   <p>আবেদন Submit করলে শিক্ষার্থীর নাম এখানে দেখা যাবে</p>
+  </div>
+  <div class="form-wrap">
+   <div id="studentList"></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+ <div class="title"><h2 style="color:#ffd166">📞 যোগাযোগ</h2></div>
+ <div class="contact-grid">
+  <div class="contact-card"><h3>📍 ঠিকানা</h3><p>Notun Bazar<br>Chatmohar, Pabna</p></div>
+  <div class="contact-card"><h3>📱 মোবাইল</h3><p>01740551723</p></div>
+  <div class="contact-card"><h3>✉️ Email</h3><p>abushahin161@gmail.com</p></div>
+ </div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Japan Language Center, Chatmohar, Pabna</p>
+<p>🇯🇵 日本語を学び、未来を作ろう 🇯🇵</p>
+</footer>
+
+<script>
+const form = document.getElementById("admissionForm");
+const studentList = document.getElementById("studentList");
+
+function getStudents(){
+  try{
+    return JSON.parse(localStorage.getItem("japanLanguageStudents") || "[]");
+  }catch(e){
+    return [];
+  }
+}
+
+function showStudents(){
+  const students = getStudents();
+  if(!students.length){
+    studentList.innerHTML = '<div class="empty-list">এখনও কোনো শিক্ষার্থীর আবেদন জমা হয়নি।</div>';
+    return;
+  }
+
+  studentList.innerHTML = students.map((student,index)=>`
+    <div class="student-item">
+      <div class="student-number">${index+1}</div>
+      <div class="student-name">${escapeHtml(student.name)}</div>
+      <div class="student-course">${escapeHtml(student.course)}</div>
+    </div>
+  `).join("");
+}
+
+function escapeHtml(value){
+  return String(value ?? "").replace(/[&<>"']/g, function(char){
+    return ({
+      "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+    })[char];
+  });
+}
+
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const student = {
+    name: document.getElementById("name").value.trim(),
+    phone: document.getElementById("phone").value.trim(),
+    father: document.getElementById("father").value.trim(),
+    dob: document.getElementById("dob").value,
+    education: document.getElementById("education").value,
+    course: document.getElementById("course").value,
+    address: document.getElementById("address").value.trim(),
+    reason: document.getElementById("reason").value.trim(),
+    submittedAt: new Date().toISOString()
+  };
+
+  const students = getStudents();
+  students.push(student);
+  localStorage.setItem("japanLanguageStudents", JSON.stringify(students));
+
+  alert("✅ ভর্তি আবেদন সফল!\n\nশিক্ষার্থীর নাম: " + student.name +
+        "\nকোর্স: " + student.course +
+        "\n\nনামটি Student List-এ যোগ হয়েছে।");
+
+  form.reset();
+  showStudents();
+  document.getElementById("student-list").scrollIntoView({behavior:"smooth"});
+});
+
+showStudents();
+</script>
+</body>
+</html>
